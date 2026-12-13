@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Team Tracker</string>
+    <string name="dashboard_title">Weekly Team Performance Tracker</string>
+</resources>
